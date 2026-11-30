@@ -44,7 +44,9 @@ RedFlag-The-Fraud-Files/
 │
 ├── README.md
 │
-└── RedFlag_Prashanth_Chakrasali.sql
+├── RedFlag_Prashanth_Chakrasali.sql
+│
+└── redflag_transactions.sql
 ```
 
 ---
